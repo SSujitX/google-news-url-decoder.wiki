@@ -1,0 +1,1 @@
+See the [README](https://github.com/SSujitX/google-news-url-decoder/blob/main/README.md) to learn about how to use googlenewsdecoder.
